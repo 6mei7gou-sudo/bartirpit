@@ -75,6 +75,16 @@
       "conditionVisibility": "secret",
       "genre": "探索・行動",
       "chapter": ""
+    },
+    {
+      "id": "65888f44-40bb-4f39-a328-60bbef9664d9",
+      "title": "理論式：「行動原理」Ⅰ",
+      "description": "コークブラックの行動原理に触れる",
+      "earned": false,
+      "rarity": "common",
+      "conditionVisibility": "public",
+      "genre": "会話",
+      "chapter": ""
     }
   ]
 }
