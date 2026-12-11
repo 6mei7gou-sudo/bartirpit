@@ -10,7 +10,8 @@
       "description": "旧TirPitにて、奥の部屋のさらに奥へ案内される",
       "earned": true,
       "rarity": "common",
-      "genre": "探索・行動"
+      "genre": "探索・行動",
+      "chapter": "Prologue"
     },
     {
       "id": "hotel-edgar-a2",
@@ -18,7 +19,8 @@
       "description": "コーク・ブラックが運営する『別の企業』の名前を聞く",
       "earned": true,
       "rarity": "common",
-      "genre": "会話"
+      "genre": "会話",
+      "chapter": "Prologue"
     },
     {
       "id": "hotel-edgar-a3",
@@ -34,7 +36,8 @@
       "description": "旧TirPitを襲撃する",
       "earned": true,
       "rarity": "rare",
-      "genre": "探索・行動"
+      "genre": "探索・行動",
+      "chapter": "Prologue"
     },
     {
       "id": "fd94f942-985f-457b-a957-a661b52de547",
@@ -42,7 +45,8 @@
       "description": "マルグレイルの話題をコーク・ブラックに聞く",
       "earned": true,
       "rarity": "rare",
-      "genre": "会話"
+      "genre": "会話",
+      "chapter": "Prologue"
     },
     {
       "id": "28535c25-e85d-4b05-8cba-01e9185439cd",
@@ -50,16 +54,27 @@
       "description": "コークブラックのメインクエストを解放する",
       "earned": true,
       "rarity": "epic",
-      "genre": "ストーリー進行"
+      "genre": "ストーリー進行",
+      "chapter": "Prologue"
     },
     {
       "id": "7905b085-b480-4fdd-a858-b8f1d6aae805",
-      "title": "黒の天秤たれ",
+      "title": "黒色たれ",
       "description": "",
       "earned": false,
       "rarity": "legendary",
       "conditionVisibility": "secret",
       "genre": "ストーリー進行"
+    },
+    {
+      "id": "67d0195d-71e0-4b4a-88b5-6002c1599f4d",
+      "title": "Stars Still Steer",
+      "description": "",
+      "earned": false,
+      "rarity": "epic",
+      "conditionVisibility": "secret",
+      "genre": "探索・行動",
+      "chapter": ""
     }
   ]
 }
