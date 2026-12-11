@@ -9,49 +9,56 @@
       "title": "沼底のチェックイン",
       "description": "旧TirPitにて、奥の部屋のさらに奥へ案内される",
       "earned": true,
-      "rarity": "common"
+      "rarity": "common",
+      "genre": "探索・行動"
     },
     {
       "id": "hotel-edgar-a2",
       "title": "涙の価値",
       "description": "コーク・ブラックが運営する『別の企業』の名前を聞く",
       "earned": true,
-      "rarity": "common"
+      "rarity": "common",
+      "genre": "会話"
     },
     {
       "id": "hotel-edgar-a3",
       "title": "その色の名は",
       "description": "コーク・ブラックの二つ名を聞く",
       "earned": true,
-      "rarity": "rare"
+      "rarity": "rare",
+      "genre": "会話"
     },
     {
       "id": "hotel-edgar-a4",
       "title": "タールの池に火をつけろ",
       "description": "旧TirPitを襲撃する",
       "earned": true,
-      "rarity": "rare"
+      "rarity": "rare",
+      "genre": "探索・行動"
     },
     {
       "id": "fd94f942-985f-457b-a957-a661b52de547",
       "title": "穢れた盃",
       "description": "マルグレイルの話題をコーク・ブラックに聞く",
       "earned": true,
-      "rarity": "rare"
+      "rarity": "rare",
+      "genre": "会話"
     },
     {
       "id": "28535c25-e85d-4b05-8cba-01e9185439cd",
       "title": "沼の底から",
       "description": "コークブラックのメインクエストを解放する",
       "earned": true,
-      "rarity": "epic"
+      "rarity": "epic",
+      "genre": "ストーリー進行"
     },
     {
       "id": "7905b085-b480-4fdd-a858-b8f1d6aae805",
       "title": "黒の天秤たれ",
       "description": "コークブラックのストーリー終了",
       "earned": false,
-      "rarity": "legendary"
+      "rarity": "legendary",
+      "genre": "ストーリー進行"
     }
   ]
 }
