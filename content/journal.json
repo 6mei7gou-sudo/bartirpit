@@ -85,6 +85,16 @@
       "conditionVisibility": "public",
       "genre": "会話",
       "chapter": ""
+    },
+    {
+      "id": "2649fc1f-cada-4e6d-a2b7-129a1d51f5c8",
+      "title": "構造式：「組織構成」Ⅰ",
+      "description": "",
+      "earned": false,
+      "rarity": "common",
+      "conditionVisibility": "secret",
+      "genre": "会話",
+      "chapter": ""
     }
   ]
 }
