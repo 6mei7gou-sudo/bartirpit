@@ -55,9 +55,10 @@
     {
       "id": "7905b085-b480-4fdd-a858-b8f1d6aae805",
       "title": "黒の天秤たれ",
-      "description": "コークブラックのストーリー終了",
+      "description": "",
       "earned": false,
       "rarity": "legendary",
+      "conditionVisibility": "secret",
       "genre": "ストーリー進行"
     }
   ]
